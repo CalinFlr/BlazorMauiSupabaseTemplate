@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xaml-comp compile="true" ?>
+<ResourceDictionary xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml">
+
+    <Color x:Key="Primary">#6366f1</Color>
+    <Color x:Key="PrimaryDark">#4f46e5</Color>
+    <Color x:Key="Accent">#f59e0b</Color>
+    <Color x:Key="White">#ffffff</Color>
+    <Color x:Key="Black">#000000</Color>
+    <Color x:Key="Gray100">#f3f4f6</Color>
+    <Color x:Key="Gray200">#e5e7eb</Color>
+    <Color x:Key="Gray300">#d1d5db</Color>
+    <Color x:Key="Gray600">#4b5563</Color>
+    <Color x:Key="Gray900">#111827</Color>
+
+    <Color x:Key="PageBackgroundColor">#f9fafb</Color>
+    <Color x:Key="PageBackgroundColorDark">#111827</Color>
+</ResourceDictionary>

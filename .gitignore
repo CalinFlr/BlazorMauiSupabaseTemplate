@@ -1,0 +1,69 @@
+# .NET build artifacts
+**/bin/
+**/obj/
+**/TestResults/
+coverage/
+
+# IDE
+.vs/
+.idea/
+**/.idea/
+**/*.sln.iml
+*.user
+*.suo
+*.rsuser
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+# Config with secrets
+appsettings.*.json
+!appsettings.json
+!appsettings.Development.json
+!appsettings.example.json
+
+# Supabase
+.env
+.env.local
+!.env.example
+
+# Node / Tailwind
+node_modules/
+package-lock.json
+yarn.lock
+
+# Generated CSS (rebuild with: npm run css:build)
+# Uncomment below if you want to regenerate from source every time:
+# src/AppName.UI/wwwroot/css/app.css
+
+# MAUI — Blazor build output
+**/wwwroot/dist/
+
+# MAUI — Android build artifacts
+**/*.apk
+**/*.aab
+**/*.ap_
+**/*.dex
+**/.gradle/
+**/local.properties
+**/intermediates/
+**/build/
+
+# MAUI — Windows build artifacts
+**/*.msix
+**/*.msixbundle
+**/*.appx
+**/*.appxbundle
+
+# MAUI — macOS / iOS build artifacts
+**/xcuserdata/
+**/DerivedData/
+**/*.xcworkspace/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.db-journal

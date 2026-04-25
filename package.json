@@ -1,0 +1,11 @@
+{
+  "name": "appname",
+  "private": true,
+  "scripts": {
+    "css:build": "npx tailwindcss -i ./src/AppName.UI/Styles/app.css -o ./src/AppName.UI/wwwroot/css/app.css --minify",
+    "css:watch": "npx tailwindcss -i ./src/AppName.UI/Styles/app.css -o ./src/AppName.UI/wwwroot/css/app.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^4.0.0"
+  }
+}

@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk.Razor">
+  <PropertyGroup>
+    <TargetFrameworks>net10.0-android;net10.0-ios;net10.0-maccatalyst</TargetFrameworks>
+    <TargetFrameworks Condition="$([MSBuild]::IsOSPlatform('windows'))">$(TargetFrameworks);net10.0-windows10.0.19041.0</TargetFrameworks>
+    <OutputType>Exe</OutputType>
+    <UseMaui>true</UseMaui>
+    <SingleProject>true</SingleProject>
+    <RootNamespace>AppName.Maui</RootNamespace>
+
+    <!-- Windows: disable MSIX packaging for development builds -->
+    <WindowsPackageType Condition="$([MSBuild]::IsOSPlatform('windows'))">None</WindowsPackageType>
+
+    <!-- App metadata -->
+    <ApplicationTitle>AppName</ApplicationTitle>
+    <ApplicationId>com.appname.app</ApplicationId>
+    <ApplicationDisplayVersion>1.0.0</ApplicationDisplayVersion>
+    <ApplicationVersion>1</ApplicationVersion>
+  </PropertyGroup>
+
+  <!-- Configuration: load appsettings.json as embedded resource -->
+  <ItemGroup>
+    <MauiAsset Include="appsettings.json" Condition="Exists('appsettings.json')" />
+    <MauiAsset Include="appsettings.Development.json" Condition="Exists('appsettings.Development.json')" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Components.WebView.Maui" />
+    <PackageReference Include="Microsoft.AspNetCore.Components.Authorization" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" />
+    <PackageReference Include="CommunityToolkit.Maui" />
+    <PackageReference Include="Serilog.Sinks.Console" />
+    <PackageReference Include="Serilog.Sinks.File" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AppName.UI\AppName.UI.csproj" />
+    <ProjectReference Include="..\AppName.Application\AppName.Application.csproj" />
+    <ProjectReference Include="..\AppName.Infrastructure\AppName.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

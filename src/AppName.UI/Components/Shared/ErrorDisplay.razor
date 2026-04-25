@@ -1,0 +1,14 @@
+<div class="flex flex-col items-center justify-center p-8 text-center">
+    <p class="text-red-600 mb-4">@Message</p>
+    @if (OnRetry.HasDelegate)
+    {
+        <button class="px-4 py-2 bg-blue-600 text-white rounded-lg" @onclick="OnRetry">
+            Try again
+        </button>
+    }
+</div>
+
+@code {
+    [Parameter] public string Message { get; set; } = "An error occurred. Please try again.";
+    [Parameter] public EventCallback OnRetry { get; set; }
+}
